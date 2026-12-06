@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PriceWise – Pricing Plans</title>
+  <meta name="description" content="Simple, transparent pricing for teams of every size.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Decorative background shapes -->
+  <div class="bg-shape bg-shape--one" aria-hidden="true"></div>
+  <div class="bg-shape bg-shape--two" aria-hidden="true"></div>
+
+  <!-- ===== HEADER ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand"><span class="brand-mark">P</span>PriceWise</a>
+
+      <nav class="nav" id="nav" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#why" class="nav-link">Features</a></li>
+          <li><a href="#pricing" class="nav-link">Pricing</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#pricing" class="btn btn--small btn--primary">Get Started</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="home">
+      <div class="container">
+        <h1>Choose the Perfect Plan for Your Needs</h1>
+        <p class="hero-sub">PriceWise gives you three simple plans: Basic for individuals, Pro for growing teams, and Enterprise for large organizations. Switch plans or cancel any time.</p>
+
+        <!-- Billing toggle -->
+        <div class="billing" role="group" aria-label="Billing period">
+          <span class="billing-label is-active" id="labelMonthly">Monthly</span>
+          <button class="switch" id="billingSwitch" role="switch" aria-checked="false" aria-label="Switch to yearly billing"><span class="switch-knob"></span></button>
+          <span class="billing-label" id="labelYearly">Yearly</span>
+          <span class="discount-badge">Save 20%</span>
+        </div>
+        <p class="discount-note" id="discountNote">Switch to yearly billing and save 20% on every plan.</p>
+      </div>
+    </section>
+
+    <!-- ===== PRICING CARDS ===== -->
+    <section class="pricing" id="pricing">
+      <div class="container pricing-grid">
+
+        <article class="card reveal" data-plan="Basic" data-monthly="9">
+          <h2 class="card-title">Basic Plan</h2>
+          <p class="card-desc">Everything an individual needs to get started.</p>
+          <p class="price"><span class="price-currency">$</span><span class="price-amount">9</span><span class="price-period">/month</span></p>
+          <p class="billed-note">Billed monthly</p>
+          <ul class="features">
+            <li>5 Projects</li>
+            <li>Basic Analytics</li>
+            <li>Email Support</li>
+            <li>5GB Storage</li>
+            <li>Standard Features</li>
+          </ul>
+          <button class="btn btn--outline btn--block plan-btn">Get Started</button>
+        </article>
+
+        <article class="card card--popular reveal" data-plan="Pro" data-monthly="19">
+          <span class="popular-badge">Most Popular</span>
+          <h2 class="card-title">Pro Plan</h2>
+          <p class="card-desc">Powerful tools for growing teams and busy projects.</p>
+          <p class="price"><span class="price-currency">$</span><span class="price-amount">19</span><span class="price-period">/month</span></p>
+          <p class="billed-note">Billed monthly</p>
+          <ul class="features">
+            <li>Unlimited Projects</li>
+            <li>Advanced Analytics</li>
+            <li>Priority Support</li>
+            <li>50GB Storage</li>
+            <li>Team Collaboration</li>
+            <li>Custom Reports</li>
+          </ul>
+          <button class="btn btn--primary btn--block plan-btn">Get Started</button>
+        </article>
+
+        <article class="card reveal" data-plan="Enterprise" data-monthly="49">
+          <h2 class="card-title">Enterprise Plan</h2>
+          <p class="card-desc">Security, control and support for large organizations.</p>
+          <p class="price"><span class="price-currency">$</span><span class="price-amount">49</span><span class="price-period">/month</span></p>
+          <p class="billed-note">Billed monthly</p>
+          <ul class="features">
+            <li>Unlimited Projects</li>
+            <li>Advanced Analytics</li>
+            <li>24/7 Premium Support</li>
+            <li>Unlimited Storage</li>
+            <li>Team Management</li>
+            <li>Custom Integrations</li>
+            <li>Dedicated Account Manager</li>
+          </ul>
+          <button class="btn btn--outline btn--block plan-btn">Get Started</button>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ===== COMPARE PLANS ===== -->
+    <section class="section" id="compare">
+      <div class="container">
+        <h2 class="section-title">Compare Plans</h2>
+        <p class="section-sub">See exactly what is included in each plan.</p>
+        <div class="table-wrap">
+          <table class="compare-table">
+            <thead>
+              <tr><th scope="col">Feature</th><th scope="col">Basic</th><th scope="col" class="col-pro">Pro</th><th scope="col">Enterprise</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Projects</th><td>5</td><td class="col-pro">Unlimited</td><td>Unlimited</td></tr>
+              <tr><th scope="row">Storage</th><td>5GB</td><td class="col-pro">50GB</td><td>Unlimited</td></tr>
+              <tr><th scope="row">Basic Analytics</th><td><span class="yes" aria-label="Included">✓</span></td><td class="col-pro"><span class="yes" aria-label="Included">✓</span></td><td><span class="yes" aria-label="Included">✓</span></td></tr>
+              <tr><th scope="row">Advanced Analytics</th><td><span class="no" aria-label="Not included">✕</span></td><td class="col-pro"><span class="yes" aria-label="Included">✓</span></td><td><span class="yes" aria-label="Included">✓</span></td></tr>
+              <tr><th scope="row">Email Support</th><td><span class="yes" aria-label="Included">✓</span></td><td class="col-pro"><span class="yes" aria-label="Included">✓</span></td><td><span class="yes" aria-label="Included">✓</span></td></tr>
+              <tr><th scope="row">Priority Support</th><td><span class="no" aria-label="Not included">✕</span></td><td class="col-pro"><span class="yes" aria-label="Included">✓</span></td><td><span class="yes" aria-label="Included">✓</span></td></tr>
+              <tr><th scope="row">24/7 Premium Support</th><td><span class="no" aria-label="Not included">✕</span></td><td class="col-pro"><span class="no" aria-label="Not included">✕</span></td><td><span class="yes" aria-label="Included">✓</span></td></tr>
+              <tr><th scope="row">Team Collaboration</th><td><span class="no" aria-label="Not included">✕</span></td><td class="col-pro"><span class="yes" aria-label="Included">✓</span></td><td><span class="yes" aria-label="Included">✓</span></td></tr>
+              <tr><th scope="row">Custom Reports</th><td><span class="no" aria-label="Not included">✕</span></td><td class="col-pro"><span class="yes" aria-label="Included">✓</span></td><td><span class="yes" aria-label="Included">✓</span></td></tr>
+              <tr><th scope="row">Team Management</th><td><span class="no" aria-label="Not included">✕</span></td><td class="col-pro"><span class="no" aria-label="Not included">✕</span></td><td><span class="yes" aria-label="Included">✓</span></td></tr>
+              <tr><th scope="row">Custom Integrations</th><td><span class="no" aria-label="Not included">✕</span></td><td class="col-pro"><span class="no" aria-label="Not included">✕</span></td><td><span class="yes" aria-label="Included">✓</span></td></tr>
+              <tr><th scope="row">Dedicated Account Manager</th><td><span class="no" aria-label="Not included">✕</span></td><td class="col-pro"><span class="no" aria-label="Not included">✕</span></td><td><span class="yes" aria-label="Included">✓</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== WHY CHOOSE US ===== -->
+    <section class="section section--tint" id="why">
+      <div class="container">
+        <h2 class="section-title">Why Choose Us?</h2>
+        <div class="why-grid">
+          <div class="why-item reveal"><span class="why-icon" aria-hidden="true">⚖</span><h3>Flexible Pricing</h3><p>Upgrade, downgrade or cancel whenever your needs change. No hidden fees.</p></div>
+          <div class="why-item reveal"><span class="why-icon" aria-hidden="true">🔒</span><h3>Secure Payments</h3><p>Every payment is encrypted and processed through trusted providers.</p></div>
+          <div class="why-item reveal"><span class="why-icon" aria-hidden="true">💬</span><h3>24/7 Support</h3><p>Our team is available around the clock to answer your questions.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FAQ ===== -->
+    <section class="section" id="faq">
+      <div class="container container--narrow">
+        <h2 class="section-title">Frequently Asked Questions</h2>
+        <div class="faq-list">
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">Can I change my plan later?<span class="faq-icon" aria-hidden="true"></span></button>
+            <div class="faq-answer"><p>Yes. You can upgrade or downgrade at any time from your account settings, and the change applies immediately.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">Is there a free trial?<span class="faq-icon" aria-hidden="true"></span></button>
+            <div class="faq-answer"><p>Every plan includes a 14-day free trial. No credit card is needed to start.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">How does yearly billing work?<span class="faq-icon" aria-hidden="true"></span></button>
+            <div class="faq-answer"><p>You pay once a year and save 20% compared with paying monthly. The price shown is the monthly equivalent.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">Which payment methods do you accept?<span class="faq-icon" aria-hidden="true"></span></button>
+            <div class="faq-answer"><p>We accept all major credit and debit cards. Enterprise customers can also pay by invoice.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">Can I cancel at any time?<span class="faq-icon" aria-hidden="true"></span></button>
+            <div class="faq-answer"><p>Yes. There are no contracts. Cancel whenever you like and keep access until the end of your billing period.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FINAL CTA ===== -->
+    <section class="cta" id="contact">
+      <div class="container cta-inner">
+        <h2>Ready to Get Started?</h2>
+        <p>Join thousands of teams who manage their projects with PriceWise. Start your free trial today.</p>
+        <a href="#pricing" class="btn btn--light">Get Started</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <a href="#home" class="brand brand--light"><span class="brand-mark">P</span>PriceWise</a>
+        <p class="footer-tag">Simple pricing for every team.</p>
+      </div>
+      <ul class="footer-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#why">Features</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <ul class="footer-links footer-social">
+        <li><a href="#home" aria-label="Twitter">Twitter</a></li>
+        <li><a href="#home" aria-label="LinkedIn">LinkedIn</a></li>
+        <li><a href="#home" aria-label="GitHub">GitHub</a></li>
+      </ul>
+    </div>
+    <p class="copyright">&copy; <span id="year">2026</span> PriceWise. All rights reserved.</p>
+  </footer>
+
+  <!-- ===== CONFIRMATION MODAL ===== -->
+  <div class="modal" id="modal" hidden>
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div id="modalConfirm">
+        <h3 id="modalTitle">Confirm your plan</h3>
+        <p class="modal-plan" id="modalPlan"></p>
+        <p class="modal-text">This is a demo. No payment will be taken.</p>
+        <div class="modal-actions">
+          <button class="btn btn--outline" id="modalClose" data-close>Close</button>
+          <button class="btn btn--primary" id="modalContinue">Continue</button>
+        </div>
+      </div>
+      <div id="modalSuccess" hidden>
+        <div class="success-icon" aria-hidden="true">✓</div>
+        <h3>Success!</h3>
+        <p class="modal-text" id="successText"></p>
+        <div class="modal-actions"><button class="btn btn--primary" data-close>Done</button></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
